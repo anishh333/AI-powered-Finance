@@ -1,0 +1,91 @@
+/* GLOBAL FONTS & DARK BACKGROUND */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+    color: #e2e8f0; /* Light text for dark mode */
+}
+
+/* MAIN DARK BACKGROUND */
+.stApp {
+    background-color: #0f1116; /* Deep dark background */
+    background-image: radial-gradient(#2d3748 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+/* SIDEBAR STYLING */
+[data-testid="stSidebar"] {
+    background-color: #161b22; /* Slightly lighter dark for sidebar */
+    border-right: 1px solid #30363d;
+}
+
+/* Sidebar Text Color */
+[data-testid="stSidebar"] h1, 
+[data-testid="stSidebar"] h2, 
+[data-testid="stSidebar"] h3, 
+[data-testid="stSidebar"] label, 
+[data-testid="stSidebar"] .stMarkdown {
+    color: #c9d1d9 !important;
+}
+
+/* HEADERS */
+h1, h2, h3 {
+    color: #f0f6fc !important;
+    font-weight: 700;
+}
+
+/* INPUT FIELDS (Dark Mode Adaptation) */
+.stNumberInput input, 
+.stSelectbox div[data-baseweb="select"], 
+.stRadio label {
+    background-color: #0d1117;
+    color: white;
+    border-radius: 8px;
+}
+
+/* PREDICTION BUTTON (Neon Gradient) */
+div.stButton > button {
+    background: linear-gradient(90deg, #8b5cf6 0%, #d946ef 100%); /* Purple to Pink Neon */
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 0.75rem 2rem;
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 0 15px rgba(139, 92, 246, 0.5); /* Glow effect */
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+div.stButton > button:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 25px rgba(217, 70, 239, 0.7);
+}
+
+/* CUSTOM CARDS (Glassmorphism Dark) */
+.css-card {
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+}
+
+/* METRIC CONTAINERS */
+div[data-testid="metric-container"] {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    padding: 15px;
+    border-radius: 12px;
+}
+div[data-testid="metric-container"] label {
+    color: #94a3b8;
+}
+div[data-testid="metric-container"] div[data-testid="stMetricValue"] {
+    color: #f8fafc;
+}
+
+/* DIVIDER */
+hr {
+    border-top: 1px solid #30363d;
+}
